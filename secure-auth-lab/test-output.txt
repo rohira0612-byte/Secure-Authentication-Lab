@@ -1,0 +1,13 @@
+test_bad_input_rejected (test_auth.AuthTests.test_bad_input_rejected) ... ok
+test_cookie_flags (test_auth.AuthTests.test_cookie_flags) ... ok
+test_cross_origin_rejected (test_auth.AuthTests.test_cross_origin_rejected) ... ok
+test_errors_are_generic (test_auth.AuthTests.test_errors_are_generic) ... ok
+test_logout_invalidates_session (test_auth.AuthTests.test_logout_invalidates_session) ... ok
+test_password_is_hashed_with_salt (test_auth.AuthTests.test_password_is_hashed_with_salt) ... ok
+test_rate_limit_and_reset (test_auth.AuthTests.test_rate_limit_and_reset) ... ok
+test_session_expires (test_auth.AuthTests.test_session_expires) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 12.420s
+
+OK
